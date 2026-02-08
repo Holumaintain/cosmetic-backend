@@ -1,9 +1,12 @@
+// Frontend-only product data
+// Images should be in public/uploads/products/
 const products = [
-  // ===== SKINCARE =====
   {
+    _id: "1",
     name: "Vitamin C Serum",
     description: "Brightens and evens skin tone",
     price: 15000,
+    original: 18000,
     image: "/uploads/products/vitc.jpg",
     category: "Skincare",
     brand: "Jumiso",
@@ -11,11 +14,14 @@ const products = [
     skinTypes: ["Normal", "Dry"],
     isFeatured: true,
     isHotDeal: true,
+    rating: 4.5,
   },
   {
+    _id: "2",
     name: "Shea Butter Lotion",
     description: "Deep moisturizing body lotion",
     price: 12000,
+    original: 14000,
     image: "/uploads/products/shea.jpg",
     category: "Body",
     brand: "Palmers",
@@ -23,10 +29,10 @@ const products = [
     skinTypes: ["Dry", "Sensitive"],
     isFeatured: true,
     isHotDeal: true,
+    rating: 4,
   },
-
-  // ===== SUPPLEMENTS =====
   {
+    _id: "3",
     name: "Multivitamins",
     description: "Daily essential vitamins for overall wellness",
     price: 8500,
@@ -37,8 +43,10 @@ const products = [
     skinTypes: [],
     isFeatured: true,
     isHotDeal: true,
+    rating: 4.2,
   },
   {
+    _id: "4",
     name: "Probiotics",
     description: "Supports gut health and immunity",
     price: 12000,
@@ -49,8 +57,10 @@ const products = [
     skinTypes: [],
     isFeatured: true,
     isHotDeal: true,
+    rating: 4.8,
   },
   {
+    _id: "5",
     name: "Herbal / Adaptogen Supplements",
     description: "Stress support and energy balance",
     price: 15000,
@@ -61,6 +71,7 @@ const products = [
     skinTypes: [],
     isFeatured: true,
     isHotDeal: true,
+    rating: 4.6,
   },
 ];
 
